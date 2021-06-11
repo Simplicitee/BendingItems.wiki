@@ -1,0 +1,66 @@
+## Required Config Values
+```yaml
+Usage: <possess, wearing, or holding>
+Element: <element to modify abilities for, or Avatar for all/any>
+Material: <the type of the item>
+```
+
+## Optional Config Values
+```yaml
+Display: '<display name for the item, color codes enabled>'
+Durability: <if the item can have durability, this will be it>
+Unbreakable: <true / false>
+Uses: <whole number, how many times the item can apply its mods before breaking>
+Lore:
+- 'A list of lore for the item'
+- 'Color codes enabled'
+Enchants:
+- <enchantment>:<level>
+Flags:
+- hide_attributes
+- hide_enchants
+```
+
+## Ability Modifiers
+```yaml
+Mods:
+  Base:
+    <attribute>: <x / +><number> #x multiplies by the number, + adds the number
+  <ability>:
+    <attribute>: <x / +><number> #apply a specific modifier for an attribute of the <ability>
+```
+
+## Shapeless Recipes
+```yaml
+Recipe:
+  Shaped: false
+  Ingredients: #can only have up to 9 ingredients, can repeat
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+  - <an ingredient>
+```
+
+## Shaped Recipes
+```yaml
+Recipe:
+  Shaped: true
+  Ingredients:
+  - <ingredient a> #matches with a in the shape, and so on for the other ingredients
+  - <ingredient b>
+  - <ingredient c>
+  - <ingredient d>
+  - <ingredient e>
+  - <ingredient f>
+  - <ingredient g>
+  - <ingredient h>
+  - <ingredient i>
+  Shape:
+  - 'abc' #top row
+  - 'def' #mid row
+  - 'ghi' #bot row
