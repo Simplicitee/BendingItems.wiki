@@ -25,9 +25,9 @@ Flags:
 ```yaml
 Mods:
   Base:
-    <attribute>: <x / +><number> #x multiplies by the number, + adds the number
+    <attribute>: '<x / +><number>' #x multiplies by the number, + adds the number
   <ability>:
-    <attribute>: <x / +><number> #apply a specific modifier for an attribute of the <ability>
+    <attribute>: '<x / +><number>' #apply a specific modifier for an attribute of the <ability>
 ```
 
 ## Shapeless Recipes
