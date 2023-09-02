@@ -19,6 +19,7 @@ Enchants:
 Flags:
 - hide_attributes
 - hide_enchants
+Model: <data for the custom model (resource pack required)>
 ```
 
 ## Ability Modifiers
