@@ -53,8 +53,8 @@ Recipe:
   Shaped: true
   Ingredients:
   - <ingredient a> #matches with a in the shape, and so on for the other ingredients
-  - <ingredient b>
-  - <ingredient c>
+  - <ingredient b> # ingredients only need to be listed once, and the letters can be
+  - <ingredient c> # reused within the shape.
   - <ingredient d>
   - <ingredient e>
   - <ingredient f>
