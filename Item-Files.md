@@ -65,3 +65,39 @@ Recipe:
   - 'abc' #top row
   - 'def' #mid row
   - 'ghi' #bot row
+```
+
+## Minecraft Attribute Modifiers
+```yaml
+Attributes:
+- '<attribute name> <operation> <amount> <equipment slot>'
+```
+
+## Specific ItemMeta
+```yaml
+ItemMeta:
+  ArmorTrim:
+    Material: <armor trim material>
+    Pattern: <armor trim pattern>
+  AxolotlBucket:
+    Variant: <axolotl variant>
+  Banner:
+    Patterns:
+    - <pattern type>;<dye color>
+  BlockData:
+    Value: <blockdata>
+  Book:
+    Title: <book title> #accepts color codes
+    Author: <book author>
+    Generation: <ORIGINAL, COPY_OF_ORIGINAL, COPY_OF_COPY>
+    Pages: #pages accept color codes
+    - '<page one text>'
+    - '<page two text>' #etc..
+  Compass:
+    TargetWorld: <world name>
+    TargetX: <x coordinate>
+    TargetY: <y coordinate>
+    TargetZ: <z coordinate>
+  LeatherArmor:
+    Color: <hex color code>
+```
